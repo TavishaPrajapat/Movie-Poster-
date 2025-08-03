@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="netflix.png" type="image/png">
+    <style>  
+     /* Media query for screens with a maximum width of 1024px */
+    @media only screen and (max-width: 1000px) {
+         /* Adjust the background image for smaller screens */
+            html{
+                background-image: url("the-bfg_trailer-screenshot.jpg");
+             background-color: black;
+            }
+            /* Styles for the main container on smaller screens */
+            .POSTER {
+                flex-direction: column;
+                align-items: center;
+            }
+            /* Styles for the Movieposter section on smaller screens */
+            .Movieposter {
+                margin-top:300px;
+                width: 95%;
+                max-width: 600px;
+                margin-bottom: 50px;
+            }
+             /* Styles for h1 elements inside the Movieposter section on smaller screens */
+            .Movieposter h1 {
+                font-size: 55px;
+                line-height: 40px;
+            }
+            /* Styles for elements with class "underimage" inside the Movieposter section on smaller screens */
+            .Movieposter .underimage {
+                font-size: 15px;
+            }
+            /* Styles for p elements inside the Movieposter section on smaller screens */
+            .Movieposter p {
+                font-size: 10px;
+            }
+           /* Styles for the Info section on smaller screens */
+            .Info {
+                width: 95%;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <!-- Main container for the movie poster and information -->
+    <div class="POSTER">
+         <!-- Movie poster and title section -->
+        <div class="Movieposter">
+            <!-- Movie tagline -->
+            <h3> "The season NEVER ends."</h3>
+             <!-- Movie title with line breaks -->
+            <h1>THE <br> WITCHING <br> SEASON</h1>
+              <!-- Subtitle -->
+            <h2 class="underimage">HALLOWEEN TALES OF TERROR</h2>   
+             <!-- Movie production information -->
+            <p>
+                 <!-- First line with large font -->
+                <span class="largefont">WITCHING SEASON FILMS </span>
+                 <!-- Middle text with different font -->
+                <span class="fontchange"> PRESENTS</span>
+                 <!-- Last line with large font -->
+                <span class="largefont">"THE WITCHING SEASON"</span>
+            </p>
+            <p>
+                 <!-- First line with different font -->
+                <span class="fontchange">THEME MUSIC BY </span>
+                 <!-- Middle text with large font -->
+                <span class="largefont"> SLASHER DAVE </span>
+                  <!-- Second middle text with different font -->
+                <span class="fontchange">MUSIC BY</span>
+                 <!-- Last line with large font -->
+                <span class="largefont">RANDIN GRAVES</span>
+            </p>
+        </div>
+         <!-- Movie information section -->
+        <div class="Info">
+             <!-- Subtitle for movie information -->
+            <h4> The Halloween season</h4>
+            <!-- Movie synopsis -->
+            <p>Fueled by nostalgia, this anthology of short horror films tells original tales of terror set during the Halloween season.</p>
+            <!-- Movie cast information -->
+            <p style="font-weight: bold;">Starring:
+                James Morris, Hailey Nebeker, Jordan Swenson, Samuel Morris, Michael Ballif</p>
+             <!-- Movie director information -->
+            <p style="font-weight: bold;"> Directed by: 
+                James Morris</p>
+                <!-- Movie release year -->
+            <h3>Released in 2015</h3>
+             <!-- Anchor to check movie reviews link -->
+            <a href="https://www.imdb.com/title/tt4993722/reviews" class="button">Check Reviews</a>
+            <!-- Anchor to watch the movie link-->
+            <a href="https://www.imdb.com/title/tt4993722/" class="button">Watch now</a>
+        </div>
+    </div>
+  </body>
+</html>

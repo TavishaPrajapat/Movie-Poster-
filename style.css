@@ -1,0 +1,154 @@
+/* Importing fonts from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Caprasimo&family=Creepster&family=Nosifer&family=Pacifico&family=Prata&family=Russo+One&family=Yeseva+One&display=swap');
+       
+ /* Set the background color, image, and other styles for the entire HTML document */
+html {
+    background-color: black;
+    margin: 0;
+    padding: 0;
+    background-image: url("the-bfg_trailer-screenshot.jpg");
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+/* Set styles for the body element */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* This will make the container occupy the full viewport height */
+    margin: 0;
+    padding: 0;
+}
+/* Set styles for the Info section */
+.Info {
+    text-align: center;
+    width: 700px; /* Set width for the Info div to control its size */
+    margin-left: 60px; /* Add some margin to the left of Info */
+}
+ /* Styles for h3 elements inside the Info section */
+.Info h3{
+    font-family: 'Creepster', cursive;
+    color:red;
+    letter-spacing:5px;
+    font-size:30px;
+}
+/* Styles for h4 elements inside the Info section */
+.Info h4 {
+    position: relative;
+    font-family: 'Nosifer', cursive;
+    color: red;
+    font-size: 50px;
+}
+/* Styles for p elements inside the Info section */
+.Info p{
+    color:#ffffff;
+    font-size:20px;
+    font-family: 'Prata', serif;
+    margin-top: 10px;
+}
+ /* Styles for the main container */
+.POSTER{
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    margin:20px;
+}
+  /* Styles for the Movieposter section */
+.Movieposter {
+    width: 700px; /* Reduce the width to make the box smaller */
+    height: 750px; /* Reduce the height to make the box smaller */
+    background-image: url("backgroundposter.png");
+    background-size: 500px 800px;
+    background-color: black;
+    background-repeat: no-repeat;
+    background-position: center 10px;
+    border: 10px solid #ffffff;
+    padding: 12px;
+}
+/* Styles for h3 elements inside the Movieposter section */
+.Movieposter h3 {
+  color:#7a818b;
+   text-align:center;
+   font-family: 'Caprasimo', cursive;
+   font-size:25px;
+   letter-spacing:1px;
+   padding:0;
+   margin:0px;
+   
+}
+ /* Styles for h2 elements inside the Movieposter section */
+.Movieposter h2{
+    font-size:35px;
+}
+/* Styles for h1 elements inside the Movieposter section */
+.Movieposter h1 {
+    color: #c44319;
+    font-family: 'Yeseva One', cursive;
+    font-size: 50px; /* Reduce the font size to fit the smaller box */
+    text-align: center;
+    margin-top: 475px; /* Adjust the margin-top to center the text */
+    padding: 0px;
+    line-height: 45px; /* Adjust the line-height to match the font size */
+}
+/* Styles for elements with class "underimage" inside the Movieposter section */
+ .Movieposter .underimage{
+    color:#9ba09a;
+    text-align:center;
+    font-size: 25px;
+}
+   /* Styles for p elements inside the Movieposter section */
+.Movieposter p{
+    color:#7a818b;
+    text-align:center;
+    font-family: 'Prata', serif;
+    font-size:8px;
+    letter-spacing:3px;
+}
+/* Styles for elements with class "largefont" inside the Movieposter section */
+.Movieposter .largefont{
+    font-size:12px;
+}
+
+@media only screen and (max-width: 768px) {
+    .POSTER {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .Movieposter {
+        width: 90%;
+        max-width: 400px;
+        margin-bottom: 20px;
+    }
+
+    .Movieposter h1 {
+        font-size: 30px;
+        line-height: 30px;
+    }
+
+    .Movieposter .underimage {
+        font-size: 28px;
+    }
+
+    .Movieposter p {
+        font-size: 14px;
+    }
+
+    .Info {
+        width: 90%;
+    }
+}
+  /* Styles for button elements */
+.button {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: #8b0000;
+    color: #fff;
+    font-size: 18px;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    border: 3px solid#ffffff;
+  }
